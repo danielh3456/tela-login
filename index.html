@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="containerPai">
+
+        <div class="containerFilhoLogin" id="containerFilhoLogin">
+
+            <div>
+                <h1  id="TituloLogar">Seja bem vindo!</h1>
+            </div>
+
+            <input type="text" placeholder="E-mail" id="Email">
+            <input type="password" placeholder="Senha" id="Senha">
+            <button onclick="logar()">Login</button>
+
+            <p>Sem login? <a onclick="RegistrarLink()" >Registre-se</a></p>
+
+        </div>
+
+
+
+        <div class="containerFilhoRegistrar" id="containerFilhoRegistrar">
+
+            <div>
+                <h1 id="TituloRegistrar">Registre-se!</h1>
+            </div>
+
+            <input type="text" placeholder="Usúario" id="RegistrarUsuario">
+            <input type="text" placeholder="E-mail" id="RegistrarEmail">
+            <input type="password" placeholder="Senha" id="RegistrarSenha">
+
+            <button onclick="registrar()">Regintrar</button>
+
+            <p class="Registrarparagrafo">Já tem conta? <a onclick="LogarLink()">Login</a></p>
+
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

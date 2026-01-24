@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(Gemini_Generated_Image_k9gc2gk9gc2gk9gc.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.containerPai {
+    min-width: 300px;
+    min-height: 400px;
+    height: auto;
+    width: auto;
+    padding: 5;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: start;
+}
+
+.containerFilhoLogin  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: start;
+}
+
+h1 {
+    display: flex;
+    text-align: center;
+}
+
+
+input {
+    width: 250px;
+    height: 25px;
+    border-radius: 5px;
+    border: 2px solid black;
+    padding: 5px;
+    border-top: none;
+    border-left: none;
+    background: transparent;
+    margin: 15px;
+    color: black;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+input:focus {
+    background: rgb(236, 236, 206);
+}
+
+::placeholder {
+    color: black;
+}
+
+button {
+    min-width: 150px;
+    min-height: 50px;
+    width: auto;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid black;
+    color: white;
+    background: black;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:active {
+    background: white;
+    color: black;
+}
+
+/*Tela de registrar*/
+
+.Registrarparagrafo{
+    margin-top: -px;
+}
+
+.containerFilhoRegistrar{
+        display: none;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: start;
+    }
+
+    a{
+        text-decoration: underline;
+        color: rgb(47, 2, 151);
+        cursor: pointer;
+    }
+
+    a:hover{
+        color: rgb(66, 46, 151);
+    }
